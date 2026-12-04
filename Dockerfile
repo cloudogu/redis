@@ -2,9 +2,9 @@
 FROM registry.cloudogu.com/official/base:3.24.4-1 AS doguctlbinary
 
 # Stage 2: Final Redis image
-FROM redis:8.10.3
+FROM redis:8.12.0
 LABEL NAME="official/redis" \
-   VERSION="8.10.3-1" \
+   VERSION="8.12.0-1" \
    maintainer="info@cloudogu.com"
 
 USER root

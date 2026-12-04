@@ -6,6 +6,10 @@ Technische Details zu einem Release finden Sie im zugehörigen Changelog.
 
 ## [Unreleased]
 
+## [v8.12.0-1] - 2026-12-04
+### Changed
+- Redis ist nun in der Version v8.12.0 verfügbar [Release-Notes](https://github.com/redis/redis/releases/tag/8.12.0)
+
 ## [v8.10.3-1] - 2026-11-19
 ### Changed
 - Redis ist nun in der Version v8.10.3 verfügbar [Release-Notes](https://github.com/redis/redis/releases/tag/8.10.3)

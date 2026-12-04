@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v8.12.0-1] - 2026-12-04
+### Changed
+- [#54] Update redis to v8.12.0
+
 ## [v8.10.3-1] - 2026-11-19
 ### Changed
 - [#52] Update redis to v8.10.3
