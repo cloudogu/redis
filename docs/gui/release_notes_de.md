@@ -5,6 +5,8 @@ Im Folgenden finden Sie die Release Notes für das Redis-Dogu.
 Technische Details zu einem Release finden Sie im zugehörigen Changelog.
 
 ## [Unreleased]
+### Changed
+- Redis ist nun in der Version v8.12.0 verfügbar [Release-Notes](https://github.com/redis/redis/releases/tag/8.12.0)
 
 ## [v8.10.3-1] - 2026-11-19
 ### Changed
