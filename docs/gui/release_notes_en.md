@@ -5,6 +5,8 @@ Below you will find the release notes for the Redis Dogu.
 Technical details on a release can be found in the corresponding Changelog.
 
 ## [Unreleased]
+
+## [v8.12.0-1] - 2026-12-04
 ### Changed
 - Redis has been updated to version v8.12.0 [Release Notes](https://github.com/redis/redis/releases/tag/8.12.0)
 
